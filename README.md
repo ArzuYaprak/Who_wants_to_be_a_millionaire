@@ -1,3 +1,33 @@
+# Unity WebSocket Experiment
+
+This repository currently contains the NativeWebSocket Unity library/sample and a Node.js WebSocket demonstration server. Despite the repository name, a complete “Who Wants to Be a Millionaire” game implementation is not present in the inspected source.
+
+**Türkçe:** Mevcut içerik Unity WebSocket örneği ve Node.js sunucusudur; tamamlanmış bir bilgi yarışması oyunu bu sürümde bulunmuyor.
+
+## Local server
+
+From the repository root:
+
+```sh
+cd NodeServer
+npm install
+npm start
+```
+
+The sample server uses port 3000 and sends text/binary messages to connected clients. Its package metadata declares Node `12.x`; runtime compatibility has not been verified in this review.
+
+The included Unity project is under `NativeWebSocket/`. Its sample scene is `NativeWebSocket/Assets/Samples~/WebSocketExample/WebSocketExampleScene.unity`; the sample assets may need to be imported/copied into a normal Unity Assets folder.
+
+## Attribution
+
+The WebSocket library and the documentation retained below originate from [endel/NativeWebSocket](https://github.com/endel/NativeWebSocket). The library uses the Apache 2.0 license; preserve `LICENSE` and all upstream notices. Library functionality must not be presented as an original implementation by this account.
+
+The original demonstration section below refers to a `Server` folder; in this repository use `NodeServer` as shown above.
+
+---
+
+## Retained upstream documentation
+
 <img src="Media/header.png?raw=true" alt="Native WebSocket" />
 
 This is the simplest and easiest WebSocket library for Unity you can find!
